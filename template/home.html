@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+
+{% block content %}
+{% for blog in object_list %}
+
+<h2><a href="{% url 'blog_detail' blog.pk %}">{{ blog.title }}</a></h2>
+<p> Malumot kiritgan: {{ blog.author }}</p>
+
+
+{% endfor %}
+
+
+
+
+{% endblock content %}

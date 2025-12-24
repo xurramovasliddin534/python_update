@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+
+{% block content %}
+<h2>Yangilikni o'chirish</h2>
+<p>Haqiqatan ham "{{ object.title }}" yangiligini o'chirmoqchimisiz?</p>
+<form method="post">
+    {% csrf_token %}
+    <button type="submit" class="btn btn-danger">Ha, o'chirish</button>
+    <a href="{% url 'blog_list_view' %}" class="btn btn-secondary"><button type="button" class="btn btn-danger">Bekor qilish</button></a>
+</form>
+
+{% endblock content %}

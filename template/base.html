@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yangiliklar</title>
+    
+</head>
+<body>
+    <header>
+        <a href="{% url 'blog_list_view' %}"><button>Django blog</button>Django blog</a>
+        <a href="{% url 'news_create' %}"><button>Yangilik yaratish</button> </a>
+    </header>
+    <div>
+        {% block content %}
+        {% endblock content %}
+    </div>
+</body>
+</html>

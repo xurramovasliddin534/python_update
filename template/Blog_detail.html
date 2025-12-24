@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>{{ object.title }}</h1>
+<p>{{ object.text }}</p>
+
+{% if object.rasm %}
+    <img style="width: 50%;"  src="{{ object.rasm.url }}" alt="Rasm bor">
+{% endif %}
+<div>
+<a href="{% url 'delete_news' object.pk %}"><button>O'chirish</button></a>
+<a href="{% url 'news_update' object.pk %}"><button>O'zgartirish</button></a>
+</div>
+{% endblock content %}
